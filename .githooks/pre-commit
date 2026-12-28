@@ -1,0 +1,13 @@
+#!/bin/sh
+# Contrôles avant commit : données interdites, puis secrets.
+root=$(git rev-parse --show-toplevel) || exit 1
+cd "$root" || exit 1
+python=.venv/Scripts/python.exe
+[ -x "$python" ] || python=.venv/bin/python
+if [ ! -x "$python" ]; then
+  echo "Environnement .venv absent : voir CONTRIBUTING.md" >&2
+  exit 1
+fi
+"$python" tools/check_commit.py || exit 1
+git diff --cached --name-only --diff-filter=ACMR -z |
+  xargs -0 -r "$python" -m detect_secrets.pre_commit_hook --baseline .secrets.baseline

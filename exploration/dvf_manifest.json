@@ -1,0 +1,3014 @@
+[
+ {
+  "annee": 2021,
+  "code": "69003",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69003.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:18+00:00",
+  "octets": 37635,
+  "sha256": "e160685895b1de65c68718b77d97583220dde28cfbf39f6605b761830e67e127"
+ },
+ {
+  "annee": 2021,
+  "code": "69029",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69029.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:18+00:00",
+  "octets": 400054,
+  "sha256": "22c52643168d39c285c3534ab6a9f5644e0b99636a8ba02384d01b2b837d69fb"
+ },
+ {
+  "annee": 2021,
+  "code": "69033",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69033.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:18+00:00",
+  "octets": 30663,
+  "sha256": "13383965191d4c2a747355e6807ffaf09374c9f063095948d8feab4b89dc694a"
+ },
+ {
+  "annee": 2021,
+  "code": "69034",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69034.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:18+00:00",
+  "octets": 511278,
+  "sha256": "2aef404046a2d6031a44ab9fcba259adcd280d3f8ce0c880819e89214e68e272"
+ },
+ {
+  "annee": 2021,
+  "code": "69040",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69040.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:18+00:00",
+  "octets": 101746,
+  "sha256": "c9d2cb7c263d9af239b3af3f4464aa478861804a1a1f7c663f813f3f47124d94"
+ },
+ {
+  "annee": 2021,
+  "code": "69044",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69044.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:18+00:00",
+  "octets": 68710,
+  "sha256": "46f8764c96144afe3d784ad135fb1bb82e0e477bdd54860da6fe408c50bdd2fd"
+ },
+ {
+  "annee": 2021,
+  "code": "69046",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69046.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:19+00:00",
+  "octets": 34524,
+  "sha256": "d5582906daff421a3fa0ec091e2fb336be1cff6f3ba885138fcbefd3cb9f7c22"
+ },
+ {
+  "annee": 2021,
+  "code": "69063",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69063.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:19+00:00",
+  "octets": 66066,
+  "sha256": "137f7a079d0d9a76133a28173eade32e45c4e212282e208bc27d300dd72deee5"
+ },
+ {
+  "annee": 2021,
+  "code": "69068",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69068.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:19+00:00",
+  "octets": 27701,
+  "sha256": "d8de5d937e6a3b157a00d951649a480ab84ed74ce52d0d4d9e91f15e2f2a49a4"
+ },
+ {
+  "annee": 2021,
+  "code": "69069",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69069.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:19+00:00",
+  "octets": 127512,
+  "sha256": "9f5fa3515ec447e4322f973aac43b1cc705b15ee70877f935c9b409dc9befca6"
+ },
+ {
+  "annee": 2021,
+  "code": "69071",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69071.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:19+00:00",
+  "octets": 11117,
+  "sha256": "fd5c271a113e89af52d2107d41b9c8964af95950d73cdbe83e5391dcc66cb112"
+ },
+ {
+  "annee": 2021,
+  "code": "69072",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69072.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:19+00:00",
+  "octets": 131686,
+  "sha256": "63e470d82f679d0063b56e511d54b32dc53125fa80896d9ee403c2f68d826d10"
+ },
+ {
+  "annee": 2021,
+  "code": "69081",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69081.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:19+00:00",
+  "octets": 181035,
+  "sha256": "1fa5b1005595c079e16575d7ee8976c1386f5e9f83b3769400ab330016da88d8"
+ },
+ {
+  "annee": 2021,
+  "code": "69085",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69085.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:19+00:00",
+  "octets": 17506,
+  "sha256": "9d8a319150c2b0b0b3e3e484018b923542e4eb09da250a1a75e212b19e3d5fbb"
+ },
+ {
+  "annee": 2021,
+  "code": "69087",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69087.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:19+00:00",
+  "octets": 30184,
+  "sha256": "d22e1e9a173ad5021b971329f608de3a0ac225a806364101663e159b3b5a1f29"
+ },
+ {
+  "annee": 2021,
+  "code": "69088",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69088.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:19+00:00",
+  "octets": 72272,
+  "sha256": "e1eb78b3e058e318e61556a5c1a30436ed4bf259daf6f5df8388ccf5f3c6da03"
+ },
+ {
+  "annee": 2021,
+  "code": "69089",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69089.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:20+00:00",
+  "octets": 160155,
+  "sha256": "2264980c455c9335c8ff4aeebe3d69c578b107c2cc4693480fcb6743b788f495"
+ },
+ {
+  "annee": 2021,
+  "code": "69091",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69091.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:20+00:00",
+  "octets": 200885,
+  "sha256": "6d653e0eecdfd8942c0ac1d675b5c4bf9a3b2aeaefe787abb010df176ea128d7"
+ },
+ {
+  "annee": 2021,
+  "code": "69096",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69096.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:20+00:00",
+  "octets": 90932,
+  "sha256": "51de1d3db6fb11cff1fbfda448d9dedb399fbefee3edae8beab3a94b06d8d77b"
+ },
+ {
+  "annee": 2021,
+  "code": "69100",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69100.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:20+00:00",
+  "octets": 75905,
+  "sha256": "5b5a3bee7e28bc721ebe36ea87feeb0723734e7d80288401d3cba637a4502e64"
+ },
+ {
+  "annee": 2021,
+  "code": "69116",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69116.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:20+00:00",
+  "octets": 77629,
+  "sha256": "6865f2b6afde55d299298c60e71b8c368610540f214bad6050398758d3e60906"
+ },
+ {
+  "annee": 2021,
+  "code": "69117",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69117.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:20+00:00",
+  "octets": 36505,
+  "sha256": "12e13cadb531a9fed66a90b91c47a3e8ee3ec41b75ec21ff41e3aae9510fbd3a"
+ },
+ {
+  "annee": 2021,
+  "code": "69127",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69127.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:21+00:00",
+  "octets": 50516,
+  "sha256": "6ad08e9f10a52a3bb97e5a4045a8072530a27325a2bae7d7416f4a533aeca98e"
+ },
+ {
+  "annee": 2021,
+  "code": "69142",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69142.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:21+00:00",
+  "octets": 59003,
+  "sha256": "0d18570a36969882b37135e31cd198c2ecf79603cf830e695ccfe15518e2914f"
+ },
+ {
+  "annee": 2021,
+  "code": "69143",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69143.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:21+00:00",
+  "octets": 81719,
+  "sha256": "2399cd4ede35a300bf94960a78160f1c8fef40d5d7588c2decbc60855e47b23e"
+ },
+ {
+  "annee": 2021,
+  "code": "69149",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69149.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:21+00:00",
+  "octets": 218664,
+  "sha256": "8f263224159b43414fd8209a7461231e1a1c42351e802d0fa2522a36b32533f5"
+ },
+ {
+  "annee": 2021,
+  "code": "69152",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69152.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:21+00:00",
+  "octets": 77912,
+  "sha256": "a92058b0cc7b4fad6acb805b46c03a490314baeed7c59b42c01024ebe695501e"
+ },
+ {
+  "annee": 2021,
+  "code": "69153",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69153.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:21+00:00",
+  "octets": 13087,
+  "sha256": "6cb515822ac0d717c2e6586082c3e677fc080c9acc421a7dd76a6221d148d5fe"
+ },
+ {
+  "annee": 2021,
+  "code": "69163",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69163.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:21+00:00",
+  "octets": 41711,
+  "sha256": "f5ffb999b807600baf5deb619104c4bc19eba4d1aafba8ffb6104e4dcd48e589"
+ },
+ {
+  "annee": 2021,
+  "code": "69168",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69168.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:21+00:00",
+  "octets": 23993,
+  "sha256": "ccb84888f7e70adbdaf96bd5802587eaff017fe678d8b0e948aeadc20c2bee0f"
+ },
+ {
+  "annee": 2021,
+  "code": "69191",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69191.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:22+00:00",
+  "octets": 115830,
+  "sha256": "5dbfbd69109777e237784aa2efcfea7d61f9c2238b93cc7d8f854f2d2836d5e8"
+ },
+ {
+  "annee": 2021,
+  "code": "69194",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69194.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:22+00:00",
+  "octets": 91879,
+  "sha256": "1f4900d17bb16f960b9e7f34dee857abb4e4c1c22001a042c0197bd24ab9983a"
+ },
+ {
+  "annee": 2021,
+  "code": "69199",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69199.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:22+00:00",
+  "octets": 264036,
+  "sha256": "6541f27a3d065304d560653fb6798f9897e8d3e3cd013d698b529aa96f6c3a7d"
+ },
+ {
+  "annee": 2021,
+  "code": "69202",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69202.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:22+00:00",
+  "octets": 224088,
+  "sha256": "cd1e0d5f5c6ccf6fadb52d1dc11dffa98e0ca106be01c87167f38ded4c7ac8c5"
+ },
+ {
+  "annee": 2021,
+  "code": "69204",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69204.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:22+00:00",
+  "octets": 151102,
+  "sha256": "d5baa4e7b735fba9e34146adc49cb3728dd91235a67a2eebf2807d3d94fad26b"
+ },
+ {
+  "annee": 2021,
+  "code": "69205",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69205.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:22+00:00",
+  "octets": 41991,
+  "sha256": "d084e8f3a66796a74f2861e91d63d18234bfa17aca0a4429804fe3650e03683b"
+ },
+ {
+  "annee": 2021,
+  "code": "69207",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69207.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:23+00:00",
+  "octets": 31650,
+  "sha256": "7fa5d2d54ed70d26b595fca6db1ab347bb398ba9ecac5e1ff0ba735a64eda20f"
+ },
+ {
+  "annee": 2021,
+  "code": "69233",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69233.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:23+00:00",
+  "octets": 24540,
+  "sha256": "cafa4c7aa46a1b0d9c48cb702f242c7d36f3a7d1bf12a665a19a32bf30359a7c"
+ },
+ {
+  "annee": 2021,
+  "code": "69244",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69244.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:23+00:00",
+  "octets": 282651,
+  "sha256": "4f5f3a5429d351222cd16093a259f4764c5a5b9309b15f1717f2d9733edcc834"
+ },
+ {
+  "annee": 2021,
+  "code": "69250",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69250.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:23+00:00",
+  "octets": 46253,
+  "sha256": "4ebbc098487cf351c76c29b2c8e950ce24a9df30f10882a8856b1e891c64a438"
+ },
+ {
+  "annee": 2021,
+  "code": "69256",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69256.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:23+00:00",
+  "octets": 337438,
+  "sha256": "f5c257f7c666180e9b0bb6a4495c2a6206f08ef0fc81670dd22e0f1a1ca04d44"
+ },
+ {
+  "annee": 2021,
+  "code": "69259",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69259.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:23+00:00",
+  "octets": 572072,
+  "sha256": "4972241bc132742ec57f22a25adff781bb5343b9a802ff8f643d09635a05db9d"
+ },
+ {
+  "annee": 2021,
+  "code": "69260",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69260.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:23+00:00",
+  "octets": 40430,
+  "sha256": "1cf596d045aa092bfdd24ac838197cc6e52b4bb97ba5834c530dcca5c035bdb6"
+ },
+ {
+  "annee": 2021,
+  "code": "69266",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69266.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:24+00:00",
+  "octets": 1667109,
+  "sha256": "a6cd02392c2170b876100c5b03b0c05511edc0a7980281c65f232a65c6a14ad2"
+ },
+ {
+  "annee": 2021,
+  "code": "69271",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69271.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:24+00:00",
+  "octets": 111052,
+  "sha256": "00a04b5925e6cf53e0e67d181637b5d6ce58eb244dfdd9f6fc0d100957bc6fd4"
+ },
+ {
+  "annee": 2021,
+  "code": "69273",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69273.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:24+00:00",
+  "octets": 83188,
+  "sha256": "bb7ba38ecf42a911dbf6bc46774059bb2a59310fae6592185229be89d874d83c"
+ },
+ {
+  "annee": 2021,
+  "code": "69275",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69275.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:24+00:00",
+  "octets": 294451,
+  "sha256": "24138fd19fb3167162cc8963a70351324cffb6efc311e571074e9863e58bbbe6"
+ },
+ {
+  "annee": 2021,
+  "code": "69276",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69276.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:24+00:00",
+  "octets": 76665,
+  "sha256": "502292ed862c2bd04f3798bb884bb7aac6be0cacdc1e6dff9e15023c0fd6c37f"
+ },
+ {
+  "annee": 2021,
+  "code": "69278",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69278.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:24+00:00",
+  "octets": 53698,
+  "sha256": "1ef73e4a9730aa68694d1abac30e15285adb72898214737532a919f2595f792d"
+ },
+ {
+  "annee": 2021,
+  "code": "69279",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69279.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:25+00:00",
+  "octets": 59413,
+  "sha256": "b3742da9199844fd8607ef57219bde26f441226444a57f37b77c7872d51578e4"
+ },
+ {
+  "annee": 2021,
+  "code": "69282",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69282.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:26+00:00",
+  "octets": 220968,
+  "sha256": "3d80eea1f942c23ff56ca5f77fd80f6ec09712ae723ab7f76fa47abec2f6962d"
+ },
+ {
+  "annee": 2021,
+  "code": "69283",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69283.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:25+00:00",
+  "octets": 105230,
+  "sha256": "829e84df1fa08760f8965e73826814305ef2b20b502fffc23cd32b0215138070"
+ },
+ {
+  "annee": 2021,
+  "code": "69284",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69284.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:26+00:00",
+  "octets": 29984,
+  "sha256": "14c20ea0700bc0a32d6b2157d26515f10962c012c26b2ea54110d2b9b7a323bb"
+ },
+ {
+  "annee": 2021,
+  "code": "69286",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69286.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:26+00:00",
+  "octets": 220853,
+  "sha256": "5f244a0de3d86be1abc4d621f393d0df8299073c1e87b8692c28c7f7f36fc3ed"
+ },
+ {
+  "annee": 2021,
+  "code": "69290",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69290.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:27+00:00",
+  "octets": 412575,
+  "sha256": "098e72b2fe63d70dd9c34c694de4ee994836037148650347b0ac33393ebb2ca5"
+ },
+ {
+  "annee": 2021,
+  "code": "69292",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69292.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:26+00:00",
+  "octets": 44119,
+  "sha256": "be002575cf70473c1f0580973c9a8b4dddd51c118a0f3d0609a884e5e435167d"
+ },
+ {
+  "annee": 2021,
+  "code": "69293",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69293.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:27+00:00",
+  "octets": 16918,
+  "sha256": "d515cfa43407be8220d0f0dd19bd2a4f958f5be21698f2c38a9993a0e1f349b9"
+ },
+ {
+  "annee": 2021,
+  "code": "69296",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69296.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:27+00:00",
+  "octets": 19630,
+  "sha256": "f64eeba9568eb096c9c825ed4a3e8f9b76325dbf6ccc706b11ae53cd447d7275"
+ },
+ {
+  "annee": 2021,
+  "code": "69381",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69381.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:29+00:00",
+  "octets": 237518,
+  "sha256": "15fb1ceabbe2e83d19f3f984934e5a063f6f21a358eb53692bbe5ed0772283f6"
+ },
+ {
+  "annee": 2021,
+  "code": "69382",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69382.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:29+00:00",
+  "octets": 291234,
+  "sha256": "d69b2c452961072426d504bae2a24ef58ed6f6c9c6e96c9a2832b2aaefda5b20"
+ },
+ {
+  "annee": 2021,
+  "code": "69383",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69383.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:30+00:00",
+  "octets": 1035673,
+  "sha256": "46c6a785b048f08c89cbc6f08175c304be2ce2c7dc6ef86c663b0c831ca62691"
+ },
+ {
+  "annee": 2021,
+  "code": "69384",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69384.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:30+00:00",
+  "octets": 348285,
+  "sha256": "12a745f0046d9ccca6879cfdfe278de57697b07c2741f238e48473ec429a5712"
+ },
+ {
+  "annee": 2021,
+  "code": "69385",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69385.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:30+00:00",
+  "octets": 440747,
+  "sha256": "b00e9f5bfdc23b0f197608592379a6fd1911a78024684227f51e190a975fde8c"
+ },
+ {
+  "annee": 2021,
+  "code": "69386",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69386.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:30+00:00",
+  "octets": 438952,
+  "sha256": "e09e4f891a38727b0115bd5583703b305b5e2e76aff9b3005bccbb7cdc767314"
+ },
+ {
+  "annee": 2021,
+  "code": "69387",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69387.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:30+00:00",
+  "octets": 917199,
+  "sha256": "91463acdc0a4075ec29f43411637136ea6ed4c1004030aedf467e40612b4c5e4"
+ },
+ {
+  "annee": 2021,
+  "code": "69388",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69388.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:31+00:00",
+  "octets": 837591,
+  "sha256": "dc9e0acf5d37cbaa04d92b9babef018eb7ef43788c912a1d184dd0334159bccb"
+ },
+ {
+  "annee": 2021,
+  "code": "69389",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/69/69389.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:32+00:00",
+  "octets": 547332,
+  "sha256": "b017e0fc8f668492b1e155f4e0b2d578bc7d89bd8528e8881beb29099d117362"
+ },
+ {
+  "annee": 2022,
+  "code": "69003",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69003.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:31+00:00",
+  "octets": 23030,
+  "sha256": "cb63612222858741ecf3b0a5ade98439d714326d2132ebc51caa57a6b39a357a"
+ },
+ {
+  "annee": 2022,
+  "code": "69029",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69029.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:32+00:00",
+  "octets": 401880,
+  "sha256": "847c2526f5555f7afadb18592910f61740a2daad6ce2f9b9258277678f103106"
+ },
+ {
+  "annee": 2022,
+  "code": "69033",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69033.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:31+00:00",
+  "octets": 29469,
+  "sha256": "92a52166af8d8fe993e2ee855957dd765f4a5a73f925efb15b32179506438404"
+ },
+ {
+  "annee": 2022,
+  "code": "69034",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69034.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:32+00:00",
+  "octets": 447197,
+  "sha256": "e852b0dcee9ae22b1f203df355375463a15bdc1e41f1e0f1608f3ef52d2cfb59"
+ },
+ {
+  "annee": 2022,
+  "code": "69040",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69040.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:32+00:00",
+  "octets": 110059,
+  "sha256": "1654d796a3b31daedda9943cd3df1504f9e9a62e2e9fb5d63012efab5c984f53"
+ },
+ {
+  "annee": 2022,
+  "code": "69044",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69044.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:32+00:00",
+  "octets": 77559,
+  "sha256": "e2f94c0f7970230fc1accd6415fd5e57fd52120822875877b28b756e020f5d85"
+ },
+ {
+  "annee": 2022,
+  "code": "69046",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69046.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:32+00:00",
+  "octets": 57609,
+  "sha256": "de1d3645d02b8864171b9baeb4516ebe50bab15841ab2140c0e39433a286e7ee"
+ },
+ {
+  "annee": 2022,
+  "code": "69063",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69063.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:32+00:00",
+  "octets": 82031,
+  "sha256": "3baf6e9852e50888d44e1505bfe952f55d6fcd38a1096856707bafa6495dcf5a"
+ },
+ {
+  "annee": 2022,
+  "code": "69068",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69068.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:32+00:00",
+  "octets": 36514,
+  "sha256": "1f0e432f03e16cc7e8eab2c3617e81e0e97d24e385d0fad648b768fef7f4b045"
+ },
+ {
+  "annee": 2022,
+  "code": "69069",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69069.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:33+00:00",
+  "octets": 134670,
+  "sha256": "37b6f38ddbb3301d40c884f175efec5fb3b512435f38805cd483c2cd286a8795"
+ },
+ {
+  "annee": 2022,
+  "code": "69071",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69071.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:33+00:00",
+  "octets": 8158,
+  "sha256": "81b0f13e847cffdcb137d726220ee3fe5a5eb1833133f7d7e43a6afbd56f210c"
+ },
+ {
+  "annee": 2022,
+  "code": "69072",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69072.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:33+00:00",
+  "octets": 233749,
+  "sha256": "e8a7d3ee62b8a3e2ff17d6c6b51c9dc541f63985b8fece9b5f0db024f8937ce5"
+ },
+ {
+  "annee": 2022,
+  "code": "69081",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69081.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:33+00:00",
+  "octets": 219786,
+  "sha256": "157e0ecfedf4054c7eb18193e33462f561919bcef5727a90b815e57ec21a47af"
+ },
+ {
+  "annee": 2022,
+  "code": "69085",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69085.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:33+00:00",
+  "octets": 19605,
+  "sha256": "e12b14c65b99c93beffdc3693a0b9f9f7fbad508e455d65102c45222007a96ae"
+ },
+ {
+  "annee": 2022,
+  "code": "69087",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69087.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:33+00:00",
+  "octets": 32555,
+  "sha256": "b6cc5e4d6a97ae60c671b54651f4a3ec124dfba3ea878f09f5039dac901c1ce7"
+ },
+ {
+  "annee": 2022,
+  "code": "69088",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69088.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:34+00:00",
+  "octets": 73649,
+  "sha256": "f9d776f24e4fbd6654a24682fbbbeda320b1f3bec83c221a4e51f849cb42b485"
+ },
+ {
+  "annee": 2022,
+  "code": "69089",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69089.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:38+00:00",
+  "octets": 179784,
+  "sha256": "955157fcdfdef4552b0b22148304a4f7af7508609a0cb96a4c1121d374131a68"
+ },
+ {
+  "annee": 2022,
+  "code": "69091",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69091.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:34+00:00",
+  "octets": 190201,
+  "sha256": "a25ee5d0336f14478daef350c285098ca9ddc7b52af5c837a4310f9f35c0be4e"
+ },
+ {
+  "annee": 2022,
+  "code": "69096",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69096.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:34+00:00",
+  "octets": 116817,
+  "sha256": "13a664b68fa77cf0e5a7ef599e743a7ca87c85cfc82d3f181b7b21107f26f4e7"
+ },
+ {
+  "annee": 2022,
+  "code": "69100",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69100.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:34+00:00",
+  "octets": 79174,
+  "sha256": "aa67fda1e0ee95c7db93497fc58f1e47bb608a40d6c859f70a88ef2d07525b34"
+ },
+ {
+  "annee": 2022,
+  "code": "69116",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69116.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:34+00:00",
+  "octets": 110839,
+  "sha256": "dab7937d41e0e119fd282f091848abcd0013d462adf4702c6ea8ced34dc61497"
+ },
+ {
+  "annee": 2022,
+  "code": "69117",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69117.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:34+00:00",
+  "octets": 29602,
+  "sha256": "5e8b6e7c38dd5ae19b82efd8762ae713cf63c85eb91cc0ca767f141c8302086f"
+ },
+ {
+  "annee": 2022,
+  "code": "69127",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69127.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:35+00:00",
+  "octets": 41826,
+  "sha256": "b1730a481927ae550f07be72a43e8117ea5d9e3929f44eefad77d6015e0eaf69"
+ },
+ {
+  "annee": 2022,
+  "code": "69142",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69142.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:35+00:00",
+  "octets": 67367,
+  "sha256": "5749d48722061511ae19ca6a73a5c71cabda4f78731e4ef0dd1ac98f5a1ad9da"
+ },
+ {
+  "annee": 2022,
+  "code": "69143",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69143.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:35+00:00",
+  "octets": 91224,
+  "sha256": "861f9e4cf1836711583bb940dde27e8d5a99457548dfd7bb87805df4397c422b"
+ },
+ {
+  "annee": 2022,
+  "code": "69149",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69149.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:35+00:00",
+  "octets": 201385,
+  "sha256": "443816ba4d49e6d69c36fa534cf10eaef02b349a997e190ee57af47d26a5cf36"
+ },
+ {
+  "annee": 2022,
+  "code": "69152",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69152.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:35+00:00",
+  "octets": 74547,
+  "sha256": "93b112db20fa39f52aba96344ef150664981784286d73a322b04a98c32b0ede7"
+ },
+ {
+  "annee": 2022,
+  "code": "69153",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69153.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:35+00:00",
+  "octets": 8601,
+  "sha256": "3392032bcf76167f8b4856c6ecda750d849396f9b1f64db8ce94b4c5df97b856"
+ },
+ {
+  "annee": 2022,
+  "code": "69163",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69163.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:35+00:00",
+  "octets": 33027,
+  "sha256": "8fb0f60eed00794fe4cedd84d7eb6fec94b2dbdbc095721c62c1946bf362ec70"
+ },
+ {
+  "annee": 2022,
+  "code": "69168",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69168.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:36+00:00",
+  "octets": 11755,
+  "sha256": "73930fa21068a3783be26510dcd3cc03d57217d7aa5f443e3a1b36d3b591caa6"
+ },
+ {
+  "annee": 2022,
+  "code": "69191",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69191.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:37+00:00",
+  "octets": 116222,
+  "sha256": "116b30838e9ec69fd812ed97f2ecdc988fa261440c52062fdd9c3e81e8723c78"
+ },
+ {
+  "annee": 2022,
+  "code": "69194",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69194.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:36+00:00",
+  "octets": 110413,
+  "sha256": "cf18cbfd34950e0f353404362758a27d10abbd389439aa9686ef2c27205b4485"
+ },
+ {
+  "annee": 2022,
+  "code": "69199",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69199.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:36+00:00",
+  "octets": 220230,
+  "sha256": "448fa4510eb00c9c46fb1509591dffd89b9d0fccf54685c90474858fa88703c5"
+ },
+ {
+  "annee": 2022,
+  "code": "69202",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69202.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:36+00:00",
+  "octets": 251472,
+  "sha256": "cf95103dcbfdf76432cef184becd3db2ba5a35e9a72563ae44b510aec77d75e3"
+ },
+ {
+  "annee": 2022,
+  "code": "69204",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69204.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:37+00:00",
+  "octets": 160389,
+  "sha256": "079b472e8a677f29e424dabf41f7dcb21d626cec517367c6c5fa2df1ced229ca"
+ },
+ {
+  "annee": 2022,
+  "code": "69205",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69205.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:37+00:00",
+  "octets": 62160,
+  "sha256": "ce42d03039400fd74a4fa605209244c85225722198eb8ea07d4ed8cceb5f847b"
+ },
+ {
+  "annee": 2022,
+  "code": "69207",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69207.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:37+00:00",
+  "octets": 25772,
+  "sha256": "ea4b04d5343291a535de5100a477d2a68924f11678e3e905496d33fec9ee60a4"
+ },
+ {
+  "annee": 2022,
+  "code": "69233",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69233.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:37+00:00",
+  "octets": 8580,
+  "sha256": "a16411a20e0245f3e31069a0659c4414a2e27f0689293086d7cff1a561a3766a"
+ },
+ {
+  "annee": 2022,
+  "code": "69244",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69244.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:38+00:00",
+  "octets": 314152,
+  "sha256": "383bb9ce83114ff0bf0515c3bd067cf54894c13c88cb30b6cbd15f52ba4ddd9f"
+ },
+ {
+  "annee": 2022,
+  "code": "69250",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69250.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:37+00:00",
+  "octets": 73016,
+  "sha256": "c9f37c41aaf3e3aa01903dd061bac99f1be53e64fd65890e6588686a941a1726"
+ },
+ {
+  "annee": 2022,
+  "code": "69256",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69256.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:37+00:00",
+  "octets": 236561,
+  "sha256": "72c0cf3350e54e4256b3aa2deed51d7bd1b19109fa3f9a0247c4762a05733af9"
+ },
+ {
+  "annee": 2022,
+  "code": "69259",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69259.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:38+00:00",
+  "octets": 544322,
+  "sha256": "001fbff4b1a85e934aba3c9801541328f259bf0e8022c6d96606671aae6708e0"
+ },
+ {
+  "annee": 2022,
+  "code": "69260",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69260.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:38+00:00",
+  "octets": 29414,
+  "sha256": "fd0d7efd450d5402fb82000adc6ad74deef19da8932732865a93a9732599ef28"
+ },
+ {
+  "annee": 2022,
+  "code": "69266",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69266.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:40+00:00",
+  "octets": 1622236,
+  "sha256": "710e9089d7e6cba76a40acc5f0829d7f6f16ff0a6a0ca49fd1f4b8119e7dedb6"
+ },
+ {
+  "annee": 2022,
+  "code": "69271",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69271.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:38+00:00",
+  "octets": 88543,
+  "sha256": "37d9b293e3f63a5a9dfff4424e028d6c4239443fa068a739fb92b6420bc1f66c"
+ },
+ {
+  "annee": 2022,
+  "code": "69273",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69273.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:39+00:00",
+  "octets": 128307,
+  "sha256": "fa812e39fc5732af1f30c29edd942f8c9e6674d4d016fc8f3119e53afaec11f1"
+ },
+ {
+  "annee": 2022,
+  "code": "69275",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69275.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:39+00:00",
+  "octets": 327805,
+  "sha256": "c5ccf2526f00b53c6fa7038775904d0f43c6d49214871652c78c108fad091bce"
+ },
+ {
+  "annee": 2022,
+  "code": "69276",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69276.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:40+00:00",
+  "octets": 80931,
+  "sha256": "8a1f031bc97443eb4661f47967439ef10b479408ef4ce8d3bd20fd947be893f9"
+ },
+ {
+  "annee": 2022,
+  "code": "69278",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69278.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:40+00:00",
+  "octets": 45116,
+  "sha256": "a43b9be991d1d8ad0c3c041bb8940ae20bbe7a8d358d6f208d87f27a48a9a20e"
+ },
+ {
+  "annee": 2022,
+  "code": "69279",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69279.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:40+00:00",
+  "octets": 54069,
+  "sha256": "f6448bf8ee65671bb674c7b7cdbde9ae10345e1aa9fd7b82709d8e51ad6c3fcf"
+ },
+ {
+  "annee": 2022,
+  "code": "69282",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69282.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:42+00:00",
+  "octets": 212533,
+  "sha256": "6453e1931e1b2032e6599648f41d936a6959fea99ca190c28d9a825783ecdcea"
+ },
+ {
+  "annee": 2022,
+  "code": "69283",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69283.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:42+00:00",
+  "octets": 79207,
+  "sha256": "b364b42f9096a4cab8e9cb31bf112f03c34514a0d8421ca90ddb2648f305918c"
+ },
+ {
+  "annee": 2022,
+  "code": "69284",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69284.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:41+00:00",
+  "octets": 30893,
+  "sha256": "0b7762f19084430ad6b2a45275effacb58d28d31661cd1e7c3eee92de3990359"
+ },
+ {
+  "annee": 2022,
+  "code": "69286",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69286.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:42+00:00",
+  "octets": 313979,
+  "sha256": "5c1e2bc9ad7a8a9e87d95e665f26dfac902126e3f225f3a289fd7164f921aef8"
+ },
+ {
+  "annee": 2022,
+  "code": "69290",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69290.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:42+00:00",
+  "octets": 416882,
+  "sha256": "721ed8f875f014cf16775f0f426cba038459086fc6e2c2ee1884beb1ab1fdde6"
+ },
+ {
+  "annee": 2022,
+  "code": "69292",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69292.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:42+00:00",
+  "octets": 54148,
+  "sha256": "3d6c880cc6203aaae0e4efe1d777323c38b5822f1a13ace5cacb317abfbcd8bc"
+ },
+ {
+  "annee": 2022,
+  "code": "69293",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69293.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:43+00:00",
+  "octets": 20002,
+  "sha256": "9e1aeb014f9c48be16c0664010e2827df494d3a91d29cbb1bc67b74d9b07d351"
+ },
+ {
+  "annee": 2022,
+  "code": "69296",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69296.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:43+00:00",
+  "octets": 27477,
+  "sha256": "3a93861a1107f9ca5061ade67329378f6a6d5fff2800c7290a4c066696b01f02"
+ },
+ {
+  "annee": 2022,
+  "code": "69381",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69381.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:43+00:00",
+  "octets": 255972,
+  "sha256": "d19945f9f09cbd67b75694dbf8fc008080b507e494c31a9db8b2ee6f099ca4b3"
+ },
+ {
+  "annee": 2022,
+  "code": "69382",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69382.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:43+00:00",
+  "octets": 270275,
+  "sha256": "edcf3fb4bf4d90e9182039a56b5cb8cac185022b1eca8ed94daff3ea2a122f75"
+ },
+ {
+  "annee": 2022,
+  "code": "69383",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69383.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:43+00:00",
+  "octets": 1080220,
+  "sha256": "4616c7c3f198a9bceb9d46f80382a624ba1a33c74efe1b412deed1a99a691fff"
+ },
+ {
+  "annee": 2022,
+  "code": "69384",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69384.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:43+00:00",
+  "octets": 376816,
+  "sha256": "41a35f29536144686a0b82ccc271e6a563cb500392a69cd8444512295a6d8adb"
+ },
+ {
+  "annee": 2022,
+  "code": "69385",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69385.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:44+00:00",
+  "octets": 426699,
+  "sha256": "fdb07f3232a80ba0fec3f4c078ec5f264913ab2ac8e13ca9c0267edf0ee41959"
+ },
+ {
+  "annee": 2022,
+  "code": "69386",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69386.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:44+00:00",
+  "octets": 497941,
+  "sha256": "2c0e18b6e48d1ca32c847f5be5f2be8d930e9e52371804c02185141e5dc08537"
+ },
+ {
+  "annee": 2022,
+  "code": "69387",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69387.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:44+00:00",
+  "octets": 961421,
+  "sha256": "1af6f8fc5714c128b50e1cf961a31e8ffb0485b2c54ce7389c3a7ae79468bd1f"
+ },
+ {
+  "annee": 2022,
+  "code": "69388",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69388.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:45+00:00",
+  "octets": 808796,
+  "sha256": "8462d9916b65dccf2a96955709b87ffd2c302fed8436fc003e51a696ff3ecdc9"
+ },
+ {
+  "annee": 2022,
+  "code": "69389",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/69/69389.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:44+00:00",
+  "octets": 538234,
+  "sha256": "c5e750bbcc90992bb339c34a9012e938705497183681b48bdce138ac91f8c61f"
+ },
+ {
+  "annee": 2023,
+  "code": "69003",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69003.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:44+00:00",
+  "octets": 26906,
+  "sha256": "1bb9d47a27a93fe3cc6f7af9abdb7c5d0e5eec45db7fb581ff0d2cf12686078a"
+ },
+ {
+  "annee": 2023,
+  "code": "69029",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69029.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:45+00:00",
+  "octets": 361920,
+  "sha256": "56392d1148cf9f37cf3ba396a6747a08a11751e169ca1731bc57ea38471a5234"
+ },
+ {
+  "annee": 2023,
+  "code": "69033",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69033.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:45+00:00",
+  "octets": 23790,
+  "sha256": "ca7321505d57093ecb63154b16300031be59e0e57a7ff2f232f88b0de87b8a78"
+ },
+ {
+  "annee": 2023,
+  "code": "69034",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69034.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:45+00:00",
+  "octets": 323345,
+  "sha256": "d2a1c7c67279e57d688b2584ec4e4ac19852891570b99ee8b86d187e1ab732af"
+ },
+ {
+  "annee": 2023,
+  "code": "69040",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69040.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:45+00:00",
+  "octets": 63176,
+  "sha256": "bdc8502e1304632d9fc0b42e1e5887123ea2e9be744b2f45f3c4605944e1658e"
+ },
+ {
+  "annee": 2023,
+  "code": "69044",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69044.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:45+00:00",
+  "octets": 50976,
+  "sha256": "4a887cce9ffd137ce6eafb048e2b0fe0ae31e38d0fcbc1876174c8d073fa4f3d"
+ },
+ {
+  "annee": 2023,
+  "code": "69046",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69046.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:46+00:00",
+  "octets": 31079,
+  "sha256": "7dc5c1cff18e7610f1520199fd43e299dfa0461ec6c70d2f72a77872f33b7fb1"
+ },
+ {
+  "annee": 2023,
+  "code": "69063",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69063.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:46+00:00",
+  "octets": 57578,
+  "sha256": "a90c3c84b477a6a20204454de96c72c2fa125ac69d6e11a872f1ad7242eb1c4e"
+ },
+ {
+  "annee": 2023,
+  "code": "69068",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69068.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:46+00:00",
+  "octets": 18514,
+  "sha256": "127870881479d860de07179e30d7df88775190022f03729cb842c6f3c6adbc73"
+ },
+ {
+  "annee": 2023,
+  "code": "69069",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69069.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:46+00:00",
+  "octets": 93871,
+  "sha256": "d2ed9c7b918f0e2b106a4637f04a88ad97b0b61def267d622e682cac9fc1fb63"
+ },
+ {
+  "annee": 2023,
+  "code": "69071",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69071.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:46+00:00",
+  "octets": 7754,
+  "sha256": "4a60c25e1c6986426df67562755a25fa9c413a2349e0b95d1aabcc6d8f0fb7a7"
+ },
+ {
+  "annee": 2023,
+  "code": "69072",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69072.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:46+00:00",
+  "octets": 92218,
+  "sha256": "433ab39e9c688224e662f16e124902fe2c11d3e7d781a6c839f7a9bfa5b81971"
+ },
+ {
+  "annee": 2023,
+  "code": "69081",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69081.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:46+00:00",
+  "octets": 120851,
+  "sha256": "9c65d04918316aeafbd74ee3e6559d0322391c1edc16599273a60cc6a16f0130"
+ },
+ {
+  "annee": 2023,
+  "code": "69085",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69085.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:46+00:00",
+  "octets": 7773,
+  "sha256": "a520ff0580ddcebd7867e41359734db09046d2fc396e81630b476fe3126f12b2"
+ },
+ {
+  "annee": 2023,
+  "code": "69087",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69087.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:47+00:00",
+  "octets": 19401,
+  "sha256": "e8de838a5cb2f1881a5c88c84f57281e3da6a4c5146e301afa523e2ab6688c62"
+ },
+ {
+  "annee": 2023,
+  "code": "69088",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69088.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:47+00:00",
+  "octets": 216077,
+  "sha256": "732419f830502ae2799f2e7f2e81f74717fe64476f3f5f651821e03ad5cb2e91"
+ },
+ {
+  "annee": 2023,
+  "code": "69089",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69089.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:47+00:00",
+  "octets": 124409,
+  "sha256": "1fb296159aa22239eb766b7a1ced4d654f0d1b327ad2ac80b2f701e17e490bf4"
+ },
+ {
+  "annee": 2023,
+  "code": "69091",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69091.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:47+00:00",
+  "octets": 128005,
+  "sha256": "b278d4b4f6269fd92e8f32a269df96484bd41651f53a7306396842ab7976e422"
+ },
+ {
+  "annee": 2023,
+  "code": "69096",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69096.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:47+00:00",
+  "octets": 68660,
+  "sha256": "a2240772dcbf6cc24b3b8ef36799def0edd9f9861287baf681306618c931eff6"
+ },
+ {
+  "annee": 2023,
+  "code": "69100",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69100.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:47+00:00",
+  "octets": 49144,
+  "sha256": "ca455ad14737e065a30bb9c2f1489f1c43fac63eb5f7bf1496ef591c8d0007d8"
+ },
+ {
+  "annee": 2023,
+  "code": "69116",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69116.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:47+00:00",
+  "octets": 73214,
+  "sha256": "37c4eb1e66102c4453e07b9f65332590d04c20255ba9b283cea3f08b7dc7e86d"
+ },
+ {
+  "annee": 2023,
+  "code": "69117",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69117.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:47+00:00",
+  "octets": 31638,
+  "sha256": "515a0ace7b68a58cf27b28b306ec8a2d52ea757b9bc52938891a6949bb02205f"
+ },
+ {
+  "annee": 2023,
+  "code": "69127",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69127.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:48+00:00",
+  "octets": 28027,
+  "sha256": "cfca79f8a43ea9a5680a817f74c5cef7c96bcb8559afebe293f2833b34f85783"
+ },
+ {
+  "annee": 2023,
+  "code": "69142",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69142.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:47+00:00",
+  "octets": 43935,
+  "sha256": "e38bae4ead5391429538985ea035926dce65a10d76d78d154cc4a03fe9b618f7"
+ },
+ {
+  "annee": 2023,
+  "code": "69143",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69143.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:48+00:00",
+  "octets": 68519,
+  "sha256": "00c200fc06fde640acbc3f6ec9671366fd46ac0c58168fe127454843c399609d"
+ },
+ {
+  "annee": 2023,
+  "code": "69149",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69149.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:48+00:00",
+  "octets": 207626,
+  "sha256": "1c819d1af195e4d6400e9310c2d4d613c8939bdec5114d835af94025db384b89"
+ },
+ {
+  "annee": 2023,
+  "code": "69152",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69152.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:48+00:00",
+  "octets": 61305,
+  "sha256": "7dd8ca01ff87e89204f42660bdea65b3a70719432ee69cbb1eb5a79c61b64909"
+ },
+ {
+  "annee": 2023,
+  "code": "69153",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69153.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:48+00:00",
+  "octets": 9730,
+  "sha256": "fe53c33f951963940878a8e0cd984e5bf256bda409cadf159f962683af4ffeaf"
+ },
+ {
+  "annee": 2023,
+  "code": "69163",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69163.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:48+00:00",
+  "octets": 23815,
+  "sha256": "f4aa4661881451bc3a56ee993e6ae0eab2b03212026db4ef0160dc223ae05963"
+ },
+ {
+  "annee": 2023,
+  "code": "69168",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69168.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:48+00:00",
+  "octets": 14277,
+  "sha256": "5a946095c83e61591ec33958900e253e5deceec38b29a60f39038fd9b4561eeb"
+ },
+ {
+  "annee": 2023,
+  "code": "69191",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69191.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:48+00:00",
+  "octets": 57852,
+  "sha256": "63f18fd6201c8f5204c70a3f4195cd91d41964a05084872b738665587a0d200a"
+ },
+ {
+  "annee": 2023,
+  "code": "69194",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69194.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:49+00:00",
+  "octets": 66299,
+  "sha256": "2410a86fdd9aadc06646cf299aa9573edb64d0ae26c0168ad990340df74de3a5"
+ },
+ {
+  "annee": 2023,
+  "code": "69199",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69199.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:48+00:00",
+  "octets": 89592,
+  "sha256": "b31479bc8d3a714c68502e40eaf1ad0d75115cd8de8dfabba932a0f0f3dbbce4"
+ },
+ {
+  "annee": 2023,
+  "code": "69202",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69202.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:49+00:00",
+  "octets": 174003,
+  "sha256": "2e3b4b4aff1a19f758fff25ce477e45e0a928b71857f4d85a2eee0197d0c3da0"
+ },
+ {
+  "annee": 2023,
+  "code": "69204",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69204.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:49+00:00",
+  "octets": 115927,
+  "sha256": "a10db4e746ab1ab36ce97284071632af7371bc8b3622c223eeb1c91c768bc489"
+ },
+ {
+  "annee": 2023,
+  "code": "69205",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69205.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:49+00:00",
+  "octets": 41925,
+  "sha256": "169634fb1a55e75366e13cace7390b7617c655690dfb81c2313fb4e60062dd2f"
+ },
+ {
+  "annee": 2023,
+  "code": "69207",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69207.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:49+00:00",
+  "octets": 32367,
+  "sha256": "d91153c100a10b0b3eab5f56dd417fdf182f3f8905b730285eb4a0a10c79c68d"
+ },
+ {
+  "annee": 2023,
+  "code": "69233",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69233.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:49+00:00",
+  "octets": 8692,
+  "sha256": "b52cdc5d85ea7e6af2b29933df8b025a345e916a66f2653f0b2ccbe6aeb74ddf"
+ },
+ {
+  "annee": 2023,
+  "code": "69244",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69244.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:50+00:00",
+  "octets": 293227,
+  "sha256": "1f94bdcf00b2b044adbe2ac9620b8be3db136e97d8228fa635e89d83268eb8a2"
+ },
+ {
+  "annee": 2023,
+  "code": "69250",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69250.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:49+00:00",
+  "octets": 52733,
+  "sha256": "c3c76c3f8ea727b0de44bf7c9fe90a667aa6a5eaaeaf4cc26f22772bdbefcfa1"
+ },
+ {
+  "annee": 2023,
+  "code": "69256",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69256.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:50+00:00",
+  "octets": 202240,
+  "sha256": "564306d62f2a2a6e2e3456d34410107b924c9349af05360942a33d930f0eace6"
+ },
+ {
+  "annee": 2023,
+  "code": "69259",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69259.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:50+00:00",
+  "octets": 536505,
+  "sha256": "082836206bcb6eaa0bd380c2f12c221157a22ff543c81002ffdf19e1d8c32235"
+ },
+ {
+  "annee": 2023,
+  "code": "69260",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69260.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:50+00:00",
+  "octets": 29232,
+  "sha256": "4c4f1a8dfbc64459bf7927f3b6a3b04a59838a052af53e2c4901d789a08d24be"
+ },
+ {
+  "annee": 2023,
+  "code": "69266",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69266.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:51+00:00",
+  "octets": 1221148,
+  "sha256": "28aee54c5be51c00c489eca7ef6263363737fa68b2a8190d03d66d55a9ad2d03"
+ },
+ {
+  "annee": 2023,
+  "code": "69271",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69271.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:50+00:00",
+  "octets": 71587,
+  "sha256": "6c12d6dab8a649de699799a196cdf4a196d12000118b1570707d5d60f5bbec6f"
+ },
+ {
+  "annee": 2023,
+  "code": "69273",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69273.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:51+00:00",
+  "octets": 56213,
+  "sha256": "426b62f6764efc5c13bed1b7c4b69c41c0bc354f1f7c025e02ebe83da0d011ea"
+ },
+ {
+  "annee": 2023,
+  "code": "69275",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69275.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:51+00:00",
+  "octets": 286170,
+  "sha256": "403a3f7e168b7976aa9e34fd68f25e936d5cbbbd415cec79363eb55ff4205d40"
+ },
+ {
+  "annee": 2023,
+  "code": "69276",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69276.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:51+00:00",
+  "octets": 45873,
+  "sha256": "addd37f8923a6a018b05586471abe422c6d053e5fe83c3ba6275021513e103ae"
+ },
+ {
+  "annee": 2023,
+  "code": "69278",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69278.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:51+00:00",
+  "octets": 47315,
+  "sha256": "f546a746f952bb16adb5d15140b275575fcf14a54a8aaded38c3ccad6a02794e"
+ },
+ {
+  "annee": 2023,
+  "code": "69279",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69279.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:51+00:00",
+  "octets": 23902,
+  "sha256": "2352a12fca341be9e3bff3bd6ecdc24e2aa762aa556b8175f5f7d45b4a217ca3"
+ },
+ {
+  "annee": 2023,
+  "code": "69282",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69282.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:53+00:00",
+  "octets": 156125,
+  "sha256": "416d97e7b4fe344b4f73ae89b522d119f7f27e5b35a89d60be5a21b6748d2942"
+ },
+ {
+  "annee": 2023,
+  "code": "69283",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69283.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:52+00:00",
+  "octets": 61794,
+  "sha256": "2c48a3f80aa14eda7b0cdefdcd14b1220253305d74fea733e9d0843cf8b0d5d4"
+ },
+ {
+  "annee": 2023,
+  "code": "69284",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69284.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:52+00:00",
+  "octets": 23661,
+  "sha256": "d36dcc5adb45efc7498a69a32ff5b996a7f550319e23d9e2f81b0ddd7ebe2fd5"
+ },
+ {
+  "annee": 2023,
+  "code": "69286",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69286.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:52+00:00",
+  "octets": 254374,
+  "sha256": "85ce91a81a1edd79f48a719f851e08ba5faf5c0ec9ea285b5d6858bb622a7b70"
+ },
+ {
+  "annee": 2023,
+  "code": "69290",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69290.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:52+00:00",
+  "octets": 389184,
+  "sha256": "ea0ed586e0c891e8f95e8152717ef163b73c894eab81f18200a32cacf4b153c3"
+ },
+ {
+  "annee": 2023,
+  "code": "69292",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69292.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:53+00:00",
+  "octets": 30612,
+  "sha256": "ddfac8438d53b598fdfa801e1e8df282f88b7d4050a74dac6877199ece14a538"
+ },
+ {
+  "annee": 2023,
+  "code": "69293",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69293.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:53+00:00",
+  "octets": 9597,
+  "sha256": "2d5e2fa12cc8042053b8145e996ec900dacc15c3a394041139d0b679d8c3f791"
+ },
+ {
+  "annee": 2023,
+  "code": "69296",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69296.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:53+00:00",
+  "octets": 18972,
+  "sha256": "9585b99f783c47c0de8899d5c2491429780f7af1b8d79b9433de736efbee49db"
+ },
+ {
+  "annee": 2023,
+  "code": "69381",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69381.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:53+00:00",
+  "octets": 178489,
+  "sha256": "58c3139b491755187336659da3b0ae61e9f84f72fa28b6f9d4c3f35b8515eea1"
+ },
+ {
+  "annee": 2023,
+  "code": "69382",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69382.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:53+00:00",
+  "octets": 270026,
+  "sha256": "63ee9e4d9c8fe5995fe95533df2794e756a5530e4e0b6d12f3493bba1e86bf89"
+ },
+ {
+  "annee": 2023,
+  "code": "69383",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69383.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:54+00:00",
+  "octets": 789659,
+  "sha256": "ea6d5c37857f6c8dd443245c9c47d6c9eced3aa2aa2a88c73034edff4619cadf"
+ },
+ {
+  "annee": 2023,
+  "code": "69384",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69384.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:54+00:00",
+  "octets": 285325,
+  "sha256": "0d9c1f25f76244bcfc3fca79549c6d0b6f54c0c7a00b5d23e9b54d6734fce057"
+ },
+ {
+  "annee": 2023,
+  "code": "69385",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69385.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:54+00:00",
+  "octets": 329623,
+  "sha256": "ec9eb2bcb481f56f7c08f55d7fda77f8d8cefe2972697a0014255b047abc0bab"
+ },
+ {
+  "annee": 2023,
+  "code": "69386",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69386.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:54+00:00",
+  "octets": 370874,
+  "sha256": "96d2c600e3a519f57d3a7e8ced28a9e61fd9b46f459c3790cf7226b1e8e1cb20"
+ },
+ {
+  "annee": 2023,
+  "code": "69387",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69387.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:54+00:00",
+  "octets": 861735,
+  "sha256": "33908463cee09f87470a520876f54262d1d4bf21e0a61719540e87fac92ddfd3"
+ },
+ {
+  "annee": 2023,
+  "code": "69388",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69388.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:55+00:00",
+  "octets": 588117,
+  "sha256": "0d1fdf0cc7729414a9f270d3f01005aff414d72bb32806b203f3d9a32d592c3e"
+ },
+ {
+  "annee": 2023,
+  "code": "69389",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/69/69389.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:55+00:00",
+  "octets": 483481,
+  "sha256": "10b059c323fa5e772796fa4c077ff2c8097cb7389293bae73ba6038443a09314"
+ },
+ {
+  "annee": 2024,
+  "code": "69003",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69003.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:55+00:00",
+  "octets": 27703,
+  "sha256": "22d831b871b171723a1cc546fd69457b63a162d0a137c1ae05084ef7a3bd581b"
+ },
+ {
+  "annee": 2024,
+  "code": "69029",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69029.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:56+00:00",
+  "octets": 299396,
+  "sha256": "3db25e1d1f20e94cdd6976ae72f0f7a055aa22ad86197222cdb0da5fd829e606"
+ },
+ {
+  "annee": 2024,
+  "code": "69033",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69033.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:55+00:00",
+  "octets": 11010,
+  "sha256": "3edb81e6a8529894be454fcaac15e3f8b5eaa604d00c0630d12b95f16ec96c9c"
+ },
+ {
+  "annee": 2024,
+  "code": "69034",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69034.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:55+00:00",
+  "octets": 339201,
+  "sha256": "9e6fdac7588e0e628f33e257447c8b7a773bc699ce5b38436532e7707f301ece"
+ },
+ {
+  "annee": 2024,
+  "code": "69040",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69040.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:55+00:00",
+  "octets": 57575,
+  "sha256": "2d96009fc7c837185608ecf9508281882c3bea39cc8502734757b8573cd8ab93"
+ },
+ {
+  "annee": 2024,
+  "code": "69044",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69044.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:55+00:00",
+  "octets": 45074,
+  "sha256": "f8c0c314c33db7e8154bcd3cb7492dbc56f429ad403cd4ca18fec252f70e012c"
+ },
+ {
+  "annee": 2024,
+  "code": "69046",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69046.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:56+00:00",
+  "octets": 36345,
+  "sha256": "7e3a767c6d6f3b3ba2d59175098fe58827f2b9263f1847e9afc4aed99a941661"
+ },
+ {
+  "annee": 2024,
+  "code": "69063",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69063.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:55+00:00",
+  "octets": 48482,
+  "sha256": "c8d7489c1885b0eab84995f9c5e28381e4287a2d1619fb1ca80320eebe72f611"
+ },
+ {
+  "annee": 2024,
+  "code": "69068",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69068.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:56+00:00",
+  "octets": 13695,
+  "sha256": "f6700d898e491d88497430be1b1166f529d70909928150b4a3d6f83aa79e00ee"
+ },
+ {
+  "annee": 2024,
+  "code": "69069",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69069.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:56+00:00",
+  "octets": 90120,
+  "sha256": "bb56d2084304cbbca661e2014583ed9ef0857653da9e4b16293184feffd41ad3"
+ },
+ {
+  "annee": 2024,
+  "code": "69071",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69071.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:56+00:00",
+  "octets": 12129,
+  "sha256": "886b6b235c357c1bf4815a8197b6dc11c484b4aa31c58ad2dbb521f87b804bd2"
+ },
+ {
+  "annee": 2024,
+  "code": "69072",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69072.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:56+00:00",
+  "octets": 80109,
+  "sha256": "1a4227a89d0397218296ee9acb402894d81bf573be67bc58b901c638a7423401"
+ },
+ {
+  "annee": 2024,
+  "code": "69081",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69081.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:58+00:00",
+  "octets": 119964,
+  "sha256": "3e06142a54b03e79d6db1ddfba5eae7ddb1a282e8311ade73051a38cebedb15e"
+ },
+ {
+  "annee": 2024,
+  "code": "69085",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69085.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:56+00:00",
+  "octets": 6936,
+  "sha256": "aad3a8539c47da05932daa7a3a992858ef78b09d7df261f4fe508697564d9e80"
+ },
+ {
+  "annee": 2024,
+  "code": "69087",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69087.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:56+00:00",
+  "octets": 20236,
+  "sha256": "d923d375f8c45547c00e29369eea63ad54687724548e963615918d4044447b87"
+ },
+ {
+  "annee": 2024,
+  "code": "69088",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69088.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:57+00:00",
+  "octets": 50656,
+  "sha256": "0f041333896f0e50cb06dbadc7927bf9fdce9f5c3c103df6c526eb22fbd35a3d"
+ },
+ {
+  "annee": 2024,
+  "code": "69089",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69089.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:57+00:00",
+  "octets": 142913,
+  "sha256": "4369f8a7e134a0438e611a5aae493129f1f93425e51a4ac15500e267afa5126b"
+ },
+ {
+  "annee": 2024,
+  "code": "69091",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69091.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:57+00:00",
+  "octets": 87826,
+  "sha256": "2c5c1a715a9bd51543e193a3a70be82eb69a30976ff63c84be9a8d2418420538"
+ },
+ {
+  "annee": 2024,
+  "code": "69096",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69096.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:57+00:00",
+  "octets": 112965,
+  "sha256": "6c720ce90b3fc64ffb76210fc545e3b6acad7cba6b6f8640228de0ef755382cc"
+ },
+ {
+  "annee": 2024,
+  "code": "69100",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69100.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:57+00:00",
+  "octets": 52634,
+  "sha256": "305901c5537854a74b7b3f99b3a6c75580b32cd7b5ef7eeeda88fee30ce46eea"
+ },
+ {
+  "annee": 2024,
+  "code": "69116",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69116.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:57+00:00",
+  "octets": 42545,
+  "sha256": "7f3b3201ff7e06c931e4cd6d87fdd57723ff5f6d4f8f113c5b811540b7050bfa"
+ },
+ {
+  "annee": 2024,
+  "code": "69117",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69117.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:57+00:00",
+  "octets": 41447,
+  "sha256": "9adcd720d034b3b3abe610f68601218611b7157f846dad41a1cec11529b471d0"
+ },
+ {
+  "annee": 2024,
+  "code": "69127",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69127.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:58+00:00",
+  "octets": 20343,
+  "sha256": "563b5e4fae29c759378a631125887edf99e9cc1348e4899dbfabbb69f900ed37"
+ },
+ {
+  "annee": 2024,
+  "code": "69142",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69142.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:58+00:00",
+  "octets": 42569,
+  "sha256": "1a286ef7f253e63e2cb6dbd4f0e43c8b9dd7c0494b61569591d3dd65796f1752"
+ },
+ {
+  "annee": 2024,
+  "code": "69143",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69143.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:59+00:00",
+  "octets": 58560,
+  "sha256": "ce7648f7536f7652138595cd5f7efbd72392b7d3c12a4f36393aee3e1386c0e1"
+ },
+ {
+  "annee": 2024,
+  "code": "69149",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69149.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:59+00:00",
+  "octets": 179541,
+  "sha256": "24f97df570d202dfdf629f0a7b90f5d3ea65072776bad59f3a41b61c504b3315"
+ },
+ {
+  "annee": 2024,
+  "code": "69152",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69152.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:59+00:00",
+  "octets": 35599,
+  "sha256": "73b70356a1aaa2ce6c2779e0cd14aa1a0afeb34ae8f4e7f6fbd8db3ffc362318"
+ },
+ {
+  "annee": 2024,
+  "code": "69153",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69153.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:59+00:00",
+  "octets": 14092,
+  "sha256": "2ec055794fd1c5ddb291f46b63c948bc8d2f8f191a2b0237392caf82fa7aaf9f"
+ },
+ {
+  "annee": 2024,
+  "code": "69163",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69163.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:59+00:00",
+  "octets": 25098,
+  "sha256": "436bb7f1e02f21befb74842d5c9bcc14a47bb65871599d4051773a1d0e9b89fd"
+ },
+ {
+  "annee": 2024,
+  "code": "69168",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69168.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:59+00:00",
+  "octets": 10402,
+  "sha256": "8a1473c1db634bd318dcc9824a7ae23ab9d6bbceea5e61b70d2c8519f929cce5"
+ },
+ {
+  "annee": 2024,
+  "code": "69191",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69191.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:59+00:00",
+  "octets": 59907,
+  "sha256": "a3eae627e4df5203af8b7f7522fb406b6f76957643727bdf42d65669fd16233f"
+ },
+ {
+  "annee": 2024,
+  "code": "69194",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69194.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:05:59+00:00",
+  "octets": 64046,
+  "sha256": "0ade6b117d72d7417212deff1b9aeb2d5ca4e142be05bccb5a149ca8dfbc48f1"
+ },
+ {
+  "annee": 2024,
+  "code": "69199",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69199.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:00+00:00",
+  "octets": 69559,
+  "sha256": "404ef4cf2680673be5ff989661c4dd7045b0acd9facc1bec9bb19307fd76a7af"
+ },
+ {
+  "annee": 2024,
+  "code": "69202",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69202.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:00+00:00",
+  "octets": 155905,
+  "sha256": "e4e5bba98e64fda260a7d51ad96faffd4603623a0cff6ed6e792a5c24a7ac293"
+ },
+ {
+  "annee": 2024,
+  "code": "69204",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69204.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:00+00:00",
+  "octets": 108576,
+  "sha256": "e483f48ef829dbede4bfa24f33fdcff0340f7bbeea18d852a804c109c69e3acf"
+ },
+ {
+  "annee": 2024,
+  "code": "69205",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69205.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:00+00:00",
+  "octets": 26969,
+  "sha256": "1f58894df3150c5231dabbcdbdc9cc4c5178e11854e894deba0679f36c578163"
+ },
+ {
+  "annee": 2024,
+  "code": "69207",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69207.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:00+00:00",
+  "octets": 29283,
+  "sha256": "9c8d66f6a38ed185e20a7e74a7c4b348e4ef58d9e9a7c326175405fec8bd953e"
+ },
+ {
+  "annee": 2024,
+  "code": "69233",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69233.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:00+00:00",
+  "octets": 7987,
+  "sha256": "7ebbb4e5717c5e114d4ac94d6700ecf19116ecbfb6f4f716d3a540d6d0d8f3f5"
+ },
+ {
+  "annee": 2024,
+  "code": "69244",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69244.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:00+00:00",
+  "octets": 192628,
+  "sha256": "25d3b9d02d76b21ff68509cff31772f632d320f35a2f700e4c1b3d1ec0213b62"
+ },
+ {
+  "annee": 2024,
+  "code": "69250",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69250.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:01+00:00",
+  "octets": 53586,
+  "sha256": "ff92f9b9c2138ed18b98072dada1906efeb47c5cc410aaee640f4ed99bb042ab"
+ },
+ {
+  "annee": 2024,
+  "code": "69256",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69256.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:01+00:00",
+  "octets": 212293,
+  "sha256": "b7336e74214ebded84e6dea113b858a5c55906bc25f2834e6032f67e8e1cfbd6"
+ },
+ {
+  "annee": 2024,
+  "code": "69259",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69259.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:01+00:00",
+  "octets": 348432,
+  "sha256": "f9cebc10c6b4ae2a47c76ea041f789323d419118d47a654eef96d064fb1b0355"
+ },
+ {
+  "annee": 2024,
+  "code": "69260",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69260.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:01+00:00",
+  "octets": 21390,
+  "sha256": "3de044a3e26b592696b72b5f98930e5dea40342147efafe24e4d6f5fcc9178f8"
+ },
+ {
+  "annee": 2024,
+  "code": "69266",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69266.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:02+00:00",
+  "octets": 1099400,
+  "sha256": "d7fbc8b4ba19393c5cb84e382af960cbcd411ad23f8c944e05cc120886e714f7"
+ },
+ {
+  "annee": 2024,
+  "code": "69271",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69271.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:02+00:00",
+  "octets": 61452,
+  "sha256": "0c763830d228deccba6687464edc27658dd5c072a41de90be6b44c0dd9bcf04b"
+ },
+ {
+  "annee": 2024,
+  "code": "69273",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69273.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:02+00:00",
+  "octets": 48030,
+  "sha256": "a62375fc263fd1c0bd775612c820560e458bf1ed3b74b0738d5b5770d9f195d6"
+ },
+ {
+  "annee": 2024,
+  "code": "69275",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69275.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:02+00:00",
+  "octets": 197124,
+  "sha256": "5785663d4f7d4f9e34c8966181f5fdf2679d647e6b69a6f88a0e47200461edea"
+ },
+ {
+  "annee": 2024,
+  "code": "69276",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69276.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:02+00:00",
+  "octets": 82405,
+  "sha256": "6a00f10a9caca5ba68869109d0c7f0a388626ab1b73ef6852ba59b725cdffafa"
+ },
+ {
+  "annee": 2024,
+  "code": "69278",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69278.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:02+00:00",
+  "octets": 61285,
+  "sha256": "ac1b59d7fad52938b29979c2f362e8994f3c75ae3ffc336d99d0c7702c1a41f3"
+ },
+ {
+  "annee": 2024,
+  "code": "69279",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69279.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:03+00:00",
+  "octets": 41892,
+  "sha256": "0f01b0e2c01798646345b038477db0ca0e6b051ea995099f7bd508f0c03c779b"
+ },
+ {
+  "annee": 2024,
+  "code": "69282",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69282.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:03+00:00",
+  "octets": 180769,
+  "sha256": "4a285a474acec0e0074ee00d1b27894bdb4d55bdbded188f7e3d3f3bea7409db"
+ },
+ {
+  "annee": 2024,
+  "code": "69283",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69283.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:04+00:00",
+  "octets": 53165,
+  "sha256": "86e2b2465f24f0746e151a57e2abfbdb8e3d33b2d4564e449feee44f576e39c2"
+ },
+ {
+  "annee": 2024,
+  "code": "69284",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69284.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:03+00:00",
+  "octets": 22344,
+  "sha256": "03f83562f9574c7906c1f45699ec86cfcc8d2a30ad2a3eb2543c809345214a64"
+ },
+ {
+  "annee": 2024,
+  "code": "69286",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69286.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:04+00:00",
+  "octets": 178045,
+  "sha256": "88698f561f747ebc38b19213b1335e6d700bcf82e905587533e46387a2b259b4"
+ },
+ {
+  "annee": 2024,
+  "code": "69290",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69290.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:04+00:00",
+  "octets": 322748,
+  "sha256": "595387f2adf3664858b967777e18ec471e42275cba7e29d50e9df09ded9edaff"
+ },
+ {
+  "annee": 2024,
+  "code": "69292",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69292.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:04+00:00",
+  "octets": 42450,
+  "sha256": "b1072f535f96094681783a0613cf9ec87e4fdfa3112fac25b22bba37ee0161e8"
+ },
+ {
+  "annee": 2024,
+  "code": "69293",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69293.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:04+00:00",
+  "octets": 16670,
+  "sha256": "8d32319d2a9774c3ca1a3af6ac73757b7a765af86c6b12e0c4faf32593a1eddd"
+ },
+ {
+  "annee": 2024,
+  "code": "69296",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69296.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:04+00:00",
+  "octets": 18573,
+  "sha256": "11042c39ef6f20e98409b2df94ad22b2f187b37fcf91ce085c8bf007451cb510"
+ },
+ {
+  "annee": 2024,
+  "code": "69381",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69381.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:05+00:00",
+  "octets": 172327,
+  "sha256": "dccdd11d7cac6edcc3c9ab8d54a79d03b592c0d670ab226bf8b57ed90dd03b1c"
+ },
+ {
+  "annee": 2024,
+  "code": "69382",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69382.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:05+00:00",
+  "octets": 232039,
+  "sha256": "4aaae127a2fd94c0b55beb10573ea0c2c4ef3d72ef2d527572006f53c85d89d7"
+ },
+ {
+  "annee": 2024,
+  "code": "69383",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69383.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:06+00:00",
+  "octets": 789021,
+  "sha256": "9ea1b0464bc6df6b79ad1784bb2c59c4493d23167cd5e204d4161452c1d4c46c"
+ },
+ {
+  "annee": 2024,
+  "code": "69384",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69384.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:06+00:00",
+  "octets": 251741,
+  "sha256": "af3ca43cac698b02a11448d8c6249f370e43eb1a70dc21ac202dd248150f75c9"
+ },
+ {
+  "annee": 2024,
+  "code": "69385",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69385.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:06+00:00",
+  "octets": 327799,
+  "sha256": "6108e47840b012047cd2e4f1df35672253e1273d2d803e1f9ac561e3eac7dc58"
+ },
+ {
+  "annee": 2024,
+  "code": "69386",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69386.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:06+00:00",
+  "octets": 397992,
+  "sha256": "b5aaf68537056f7bd7cd2d0c0f3b8addb0097fdae7aeba486a0d5cc54d2d7f89"
+ },
+ {
+  "annee": 2024,
+  "code": "69387",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69387.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:07+00:00",
+  "octets": 743246,
+  "sha256": "0476433ed2dae575ac717b0434f61f7c4917dbd1de02cb23017e3dc1a4f373e7"
+ },
+ {
+  "annee": 2024,
+  "code": "69388",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69388.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:07+00:00",
+  "octets": 519159,
+  "sha256": "58f6edac20b286fe69b284fbaf193262dbfd7bb1649a43754d3fa765f8746f89"
+ },
+ {
+  "annee": 2024,
+  "code": "69389",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/69/69389.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:07+00:00",
+  "octets": 352482,
+  "sha256": "02ecf10afa9a8e8b240308f77b0930e15c9cbb366d23db6de6304cbe910d5ee8"
+ },
+ {
+  "annee": 2025,
+  "code": "69003",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69003.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:07+00:00",
+  "octets": 22201,
+  "sha256": "80983780ab6af6d49d0e035fbcc82fe789ba45f0bf5e51e25f3990f4b41a5096"
+ },
+ {
+  "annee": 2025,
+  "code": "69029",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69029.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:08+00:00",
+  "octets": 304065,
+  "sha256": "d5b12545fa0a52ba414bb45e6a92ffbbc4933b83da18c567efba14fe79c02b86"
+ },
+ {
+  "annee": 2025,
+  "code": "69033",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69033.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:07+00:00",
+  "octets": 16650,
+  "sha256": "0f8dced8fa6c759ea8bbc2b47d480d92f94c0e27040bc5fe531c44ca5c4c95f7"
+ },
+ {
+  "annee": 2025,
+  "code": "69034",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69034.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:09+00:00",
+  "octets": 381286,
+  "sha256": "c9d0c4a66ce72866cea94c01b36b6da73bc15a8447d8bac9df81f4bb85619ce1"
+ },
+ {
+  "annee": 2025,
+  "code": "69040",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69040.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:08+00:00",
+  "octets": 54366,
+  "sha256": "20ec181a1fa1cb8150575d415f52ebb4f9179df7252132c41ca867b6c6e2018b"
+ },
+ {
+  "annee": 2025,
+  "code": "69044",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69044.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:09+00:00",
+  "octets": 50405,
+  "sha256": "6f0ed4ba23509289e9f21fa5d40c6e00ebb0b312457a671dfc8b4d87fe05f3e1"
+ },
+ {
+  "annee": 2025,
+  "code": "69046",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69046.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:09+00:00",
+  "octets": 58675,
+  "sha256": "bb4bda712faddbbe9ff63ee4b7d80b89c91b7e3d80f516f7b2edec6acb0e84b2"
+ },
+ {
+  "annee": 2025,
+  "code": "69063",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69063.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:09+00:00",
+  "octets": 43428,
+  "sha256": "d23063a24d8f676423f1842fa659748c965131215a1293fec0599e798a40d41d"
+ },
+ {
+  "annee": 2025,
+  "code": "69068",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69068.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:10+00:00",
+  "octets": 25124,
+  "sha256": "e923d17f79614fd5a5e6112ea13167ec7e2fc22cc06aa17a4265e150e4cf09f6"
+ },
+ {
+  "annee": 2025,
+  "code": "69069",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69069.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:10+00:00",
+  "octets": 87817,
+  "sha256": "e86b281a88ebb0190bc361530284914cd75dd62249e6a21a5d5f52cfbcbf8eee"
+ },
+ {
+  "annee": 2025,
+  "code": "69071",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69071.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:10+00:00",
+  "octets": 8513,
+  "sha256": "8f30560a4aa2400d2469dee4ed144022d0f2888fd463ccba4d8cdf7c81a6570a"
+ },
+ {
+  "annee": 2025,
+  "code": "69072",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69072.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:10+00:00",
+  "octets": 79672,
+  "sha256": "7f1ac264d80384570bee1ad4de1c9cc34b2ee8f6b996582e005bf41fcd2e24db"
+ },
+ {
+  "annee": 2025,
+  "code": "69081",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69081.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:11+00:00",
+  "octets": 152609,
+  "sha256": "e54ad4c33a3f4e494c237ddd9bc319e90b05efa3a80a13e55a4ae09cfb669c13"
+ },
+ {
+  "annee": 2025,
+  "code": "69085",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69085.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:10+00:00",
+  "octets": 16761,
+  "sha256": "77b179a5f681be222a63fdd6ea98df0f2045bf5ea79fd6db00bf995566cc90cc"
+ },
+ {
+  "annee": 2025,
+  "code": "69087",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69087.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:10+00:00",
+  "octets": 20581,
+  "sha256": "677041e4aa1012650449a0659d96f6080f9baa6d1012600cdf76ac22cff75f61"
+ },
+ {
+  "annee": 2025,
+  "code": "69088",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69088.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:10+00:00",
+  "octets": 68351,
+  "sha256": "e220347fec5a2c836974ec9c51ceacd207f9ccee716ed45990b91879baa7e780"
+ },
+ {
+  "annee": 2025,
+  "code": "69089",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69089.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:11+00:00",
+  "octets": 106561,
+  "sha256": "ad69835c6b90c0a2097036cf72f7c385d82917d0a17aa8af494b4d123ff6c6ac"
+ },
+ {
+  "annee": 2025,
+  "code": "69091",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69091.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:11+00:00",
+  "octets": 85331,
+  "sha256": "df72c579add35940c2d85e69e7c892a1c0339909262438b33fa38d8022949c6e"
+ },
+ {
+  "annee": 2025,
+  "code": "69096",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69096.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:11+00:00",
+  "octets": 49597,
+  "sha256": "838320d16d1f666aa6df703287106ee28ef267eca3a8eb28e15a9877091e0ce6"
+ },
+ {
+  "annee": 2025,
+  "code": "69100",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69100.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:11+00:00",
+  "octets": 45428,
+  "sha256": "841ea8d2d55e1e9bda9c413ffe13d211372703c257c6c2d9b3d7ed44037bd259"
+ },
+ {
+  "annee": 2025,
+  "code": "69116",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69116.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:11+00:00",
+  "octets": 38295,
+  "sha256": "1224c18c84ff849e62d848e4d8fa37137503769c9c1b0cf6bdeff8673ac24614"
+ },
+ {
+  "annee": 2025,
+  "code": "69117",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69117.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:12+00:00",
+  "octets": 43699,
+  "sha256": "a0afde21c87767b6c9613a559e812181ddbb954a5362d3833ca69c02dd2ad5a6"
+ },
+ {
+  "annee": 2025,
+  "code": "69127",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69127.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:11+00:00",
+  "octets": 37958,
+  "sha256": "85fd5fa780f2e184c9838e114772ca24c52ab9a25eee8019c545c36b7b5e66de"
+ },
+ {
+  "annee": 2025,
+  "code": "69142",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69142.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:12+00:00",
+  "octets": 48971,
+  "sha256": "1500f88af93c0ea5088da18128d331368dcee28bd2b443ad7bbf5a5d8de7055f"
+ },
+ {
+  "annee": 2025,
+  "code": "69143",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69143.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:12+00:00",
+  "octets": 63662,
+  "sha256": "d8e0e8b78c7358762df069bf4e7a6b80f2bf90551b4748573b236e6891b26795"
+ },
+ {
+  "annee": 2025,
+  "code": "69149",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69149.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:12+00:00",
+  "octets": 222032,
+  "sha256": "c972c5c41b685b0b2f8b47cdcb05f3e72e86b0be3c0368f817e75394e5ee3db9"
+ },
+ {
+  "annee": 2025,
+  "code": "69152",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69152.csv",
+  "statut": "absent"
+ },
+ {
+  "annee": 2025,
+  "code": "69153",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69153.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:12+00:00",
+  "octets": 12511,
+  "sha256": "59bd0720f91a77ca84d06b75bca9d547a9051e46cb3a23e23614304bccee1642"
+ },
+ {
+  "annee": 2025,
+  "code": "69163",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69163.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:12+00:00",
+  "octets": 36723,
+  "sha256": "93609a36c251baf7fe0a039431f12f68cb622ce93bc2974d85db8b8feec2517f"
+ },
+ {
+  "annee": 2025,
+  "code": "69168",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69168.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:12+00:00",
+  "octets": 5176,
+  "sha256": "5da70e6c5b8dd510fe80d9b28c8d3bbfb55d0eef1ce648e67f3d9a4f99c4d090"
+ },
+ {
+  "annee": 2025,
+  "code": "69191",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69191.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:13+00:00",
+  "octets": 60479,
+  "sha256": "8f8b64e426c672b4a3e219b3645deaa19d88ada1570a08df86ccc617d0b26d99"
+ },
+ {
+  "annee": 2025,
+  "code": "69194",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69194.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:13+00:00",
+  "octets": 99690,
+  "sha256": "beddd43acb3300f68395e717d2586fc6f5dc0e8d0a1e6e7c984c88c799b1e05c"
+ },
+ {
+  "annee": 2025,
+  "code": "69199",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69199.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:13+00:00",
+  "octets": 63847,
+  "sha256": "d6810807ea5d33b62596093ed95526e5d21b9f079d63f6d44497f887cbdbeb62"
+ },
+ {
+  "annee": 2025,
+  "code": "69202",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69202.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:14+00:00",
+  "octets": 197995,
+  "sha256": "ad49a225d4364020ac592f8799aa89e76453397486fe69676258d178812cf6f3"
+ },
+ {
+  "annee": 2025,
+  "code": "69204",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69204.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:14+00:00",
+  "octets": 158896,
+  "sha256": "21235b37c5bc523425769e83ab31d2dd1622f76b6f933896dd7c93f5014612a4"
+ },
+ {
+  "annee": 2025,
+  "code": "69205",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69205.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:14+00:00",
+  "octets": 37349,
+  "sha256": "676c85d5b950c68763988c8f75efe317acab348d82fa66a41e3da6ac10d2b779"
+ },
+ {
+  "annee": 2025,
+  "code": "69207",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69207.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:14+00:00",
+  "octets": 26297,
+  "sha256": "1abf96bdba32789f93a3048427e3bc31851d8c4abb74564de7559671984a7015"
+ },
+ {
+  "annee": 2025,
+  "code": "69233",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69233.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:13+00:00",
+  "octets": 13753,
+  "sha256": "1319134e592f1dc59c7005adda23c9448101edfadda3c3d086b6043ca83aa68c"
+ },
+ {
+  "annee": 2025,
+  "code": "69244",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69244.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:14+00:00",
+  "octets": 228605,
+  "sha256": "7c36af5c5b51213aadd65db1f952071487fc15655df5c831bcc4e4d9a0654784"
+ },
+ {
+  "annee": 2025,
+  "code": "69250",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69250.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:14+00:00",
+  "octets": 47386,
+  "sha256": "e4ef291586a94965aaaf5cd1ddf4a1bb2c2b51a516c5dfe8aad8505595a0d397"
+ },
+ {
+  "annee": 2025,
+  "code": "69256",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69256.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:15+00:00",
+  "octets": 545430,
+  "sha256": "9e34cdfccfde366559ead8b11440fd7f98bfe1f15a11692bbae10fd5ac0c0bff"
+ },
+ {
+  "annee": 2025,
+  "code": "69259",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69259.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:16+00:00",
+  "octets": 356078,
+  "sha256": "75cf73e28468747d4dbf9af85770229016e4045d061a51ef3a7f108f7dc8f511"
+ },
+ {
+  "annee": 2025,
+  "code": "69260",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69260.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:16+00:00",
+  "octets": 35984,
+  "sha256": "bfc8bf180bc0bc0fd2ffab73d41ac8645487dbaf951450066fe2d91f93d0f765"
+ },
+ {
+  "annee": 2025,
+  "code": "69266",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69266.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:17+00:00",
+  "octets": 1185972,
+  "sha256": "85dede64b0fc24c8cc6ac1cd74c18fefddaea83df604d2e53e2b6ef460c29b00"
+ },
+ {
+  "annee": 2025,
+  "code": "69271",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69271.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:16+00:00",
+  "octets": 79329,
+  "sha256": "be65eb777cb1fe32f758c39c072fc51640bb9b96839a4b58910ee6ed68d8e763"
+ },
+ {
+  "annee": 2025,
+  "code": "69273",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69273.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:16+00:00",
+  "octets": 67226,
+  "sha256": "d94bdaedb4d9ba10429b28c7c847285aa6d9bbffa6482d005e985757c6f82ad2"
+ },
+ {
+  "annee": 2025,
+  "code": "69275",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69275.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:18+00:00",
+  "octets": 231528,
+  "sha256": "2b8157714f54332c2f1c20542c2c8158c45f143c3cf138378694b66ee06e63ab"
+ },
+ {
+  "annee": 2025,
+  "code": "69276",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69276.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:17+00:00",
+  "octets": 51610,
+  "sha256": "107cdc1ef699971f95bee652e12f8e614f73264ac1686db6ce28f6acea367802"
+ },
+ {
+  "annee": 2025,
+  "code": "69278",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69278.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:17+00:00",
+  "octets": 47129,
+  "sha256": "b7dd30409a8ea94ad74beb5268638ff8f4755b4cdf21fa6438ac2e2295f7d354"
+ },
+ {
+  "annee": 2025,
+  "code": "69279",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69279.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:18+00:00",
+  "octets": 29106,
+  "sha256": "a1d8a7b1d0fede9c8cf161e4a70339cfe06abdfeb0898fcce11aac820b625359"
+ },
+ {
+  "annee": 2025,
+  "code": "69282",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69282.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:18+00:00",
+  "octets": 195403,
+  "sha256": "89d0c6e5c46695466627e25592963bfef6f32d1fbe0fdde0d8c3cf6c0baa5a71"
+ },
+ {
+  "annee": 2025,
+  "code": "69283",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69283.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:18+00:00",
+  "octets": 52705,
+  "sha256": "11be1ff4ed72755ddf7f51f2cfae2d85d65a2df4ebff47e2b97e66e6fd2ee8b3"
+ },
+ {
+  "annee": 2025,
+  "code": "69284",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69284.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:18+00:00",
+  "octets": 23959,
+  "sha256": "514025ce1f0fe8cf5c2e0e5dd9350eacc90b08da17acb69d19252b5e47419f06"
+ },
+ {
+  "annee": 2025,
+  "code": "69286",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69286.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:18+00:00",
+  "octets": 172244,
+  "sha256": "6f9fd0e305b768844275e8ded6cace6d49fdd90e3d988e5fb678b1ddb512a495"
+ },
+ {
+  "annee": 2025,
+  "code": "69290",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69290.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:19+00:00",
+  "octets": 370484,
+  "sha256": "e29c02219b4c9b67102b434919bb1370b8fd359a777de548a81876e4f7334494"
+ },
+ {
+  "annee": 2025,
+  "code": "69292",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69292.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:18+00:00",
+  "octets": 44984,
+  "sha256": "0cfc6a2f85c1b861284a0dc14b6fbf49de9488809d075e8358ce2cf1dfe17542"
+ },
+ {
+  "annee": 2025,
+  "code": "69293",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69293.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:18+00:00",
+  "octets": 9507,
+  "sha256": "e25659ffc942b97e3949f674530915936ee7748ba248bd0bd9420340cb18699c"
+ },
+ {
+  "annee": 2025,
+  "code": "69296",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69296.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:18+00:00",
+  "octets": 20504,
+  "sha256": "23f079b42fabdfbbf42798f06b135a5cf5bfd840cdda183bd2eb7ba9ffe3cd13"
+ },
+ {
+  "annee": 2025,
+  "code": "69381",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69381.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:19+00:00",
+  "octets": 220806,
+  "sha256": "9214383dcdf4c424258e80e1e56a6ee1a592dd3f35a17b4e7a84da239b104433"
+ },
+ {
+  "annee": 2025,
+  "code": "69382",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69382.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:20+00:00",
+  "octets": 287754,
+  "sha256": "ff28f0466c2b0d52852db80bbea3e8dd4fe7c382d1a896a1e86e0c44ebfdf24e"
+ },
+ {
+  "annee": 2025,
+  "code": "69383",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69383.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:21+00:00",
+  "octets": 865076,
+  "sha256": "1de7edfa24dde5e6da6457b18b40ce0ab66547888f71e4be190190896a1ebee5"
+ },
+ {
+  "annee": 2025,
+  "code": "69384",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69384.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:20+00:00",
+  "octets": 324677,
+  "sha256": "cdd991ab044c3e11b5d2a3a2cc36fd975fa75aeaa73cf8174940390fdde7d079"
+ },
+ {
+  "annee": 2025,
+  "code": "69385",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69385.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:20+00:00",
+  "octets": 334152,
+  "sha256": "3557c91105cab001c154c0e693641fbfdf7bc557b0bd8e48d7f5fd7a7f8d0407"
+ },
+ {
+  "annee": 2025,
+  "code": "69386",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69386.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:22+00:00",
+  "octets": 398405,
+  "sha256": "12843f7256a138e94b763414970c5d1bb836a6f5112745336a7988eea5993b28"
+ },
+ {
+  "annee": 2025,
+  "code": "69387",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69387.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:23+00:00",
+  "octets": 778727,
+  "sha256": "bb76353b03f6608cd50b1874494b31d96b3b0de06286858b909f2460d53b9115"
+ },
+ {
+  "annee": 2025,
+  "code": "69388",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69388.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:24+00:00",
+  "octets": 634785,
+  "sha256": "38fde8d7b9377c08b8a4e3dee6884074f2518daaff06fedbeae8cc56f59a9db9"
+ },
+ {
+  "annee": 2025,
+  "code": "69389",
+  "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/69/69389.csv",
+  "statut": "ok",
+  "recupere_le": "2026-12-28T12:06:24+00:00",
+  "octets": 400084,
+  "sha256": "621f53f45d63a143d75c7c3e4fd1d63201f024a8519b022fbf74a19e5e0986f8"
+ }
+]

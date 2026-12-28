@@ -1,0 +1,55 @@
+{
+  "test": [
+    "2025-07-01",
+    "2026-01-01"
+  ],
+  "resultats": {
+    "Ensemble": {
+      "ventes": 8640.0,
+      "baseline_erreur_pct": 15.1,
+      "modele_erreur_pct": 11.72,
+      "gain_pct": 22.38,
+      "a_10_pct": 43.58,
+      "a_20_pct": 73.6,
+      "biais_median_pct": -2.84,
+      "couverture_pct": 79.49,
+      "largeur_plus_ou_moins_pct": 23.74
+    },
+    "Appartement": {
+      "ventes": 7234.0,
+      "baseline_erreur_pct": 14.72,
+      "modele_erreur_pct": 11.25,
+      "gain_pct": 23.53,
+      "a_10_pct": 44.93,
+      "a_20_pct": 75.49,
+      "biais_median_pct": -2.96,
+      "couverture_pct": 79.62,
+      "largeur_plus_ou_moins_pct": 23.02
+    },
+    "Maison": {
+      "ventes": 1406.0,
+      "baseline_erreur_pct": 17.54,
+      "modele_erreur_pct": 14.71,
+      "gain_pct": 16.17,
+      "a_10_pct": 36.63,
+      "a_20_pct": 63.87,
+      "biais_median_pct": -1.78,
+      "couverture_pct": 78.81,
+      "largeur_plus_ou_moins_pct": 29.07
+    }
+  },
+  "criteres": {
+    "gain_d_au_moins_20_pct": true,
+    "meilleur_sur_appartements_et_maisons": true,
+    "couverture_entre_75_et_85_pct": true
+  },
+  "reussi": true,
+  "empreintes": {
+    "dvf_cleaning.py": "6a1e390e9e13a267a59a8453399699d9416278dc105c7789a97aa899a03ac205",
+    "features.py": "932bc0a27dc3883c9000f4077f8043a75fd544fe6f205ae4bd162fce76c9a40c",
+    "models.py": "f67f6fe8824a6ae2d25643c8afdac1d2d232a7fa14496fa92709ddb8c7328f07",
+    "intervals.py": "7eb0c9285182844f16e3b4951733b4f9d8071ad32884bec97f19647e0aa23b6a",
+    "baseline.py": "eb91a24256fb3ef969a8329fba5b8bff0f3a0c457ff450695a1c54b0d9e43b43",
+    "dvf_manifest.json": "18c0a25a07b00169cf8fceb41a9c4e0a2f3d713039f7f67290e22a92030f21c2"
+  }
+}

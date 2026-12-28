@@ -1,0 +1,35 @@
+# Données DVF et modèles entraînés : ne jamais publier
+data/
+model/
+*.pkl
+*.joblib
+*.parquet
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# .NET
+bin/
+obj/
+TestResults/
+*.user
+.vs/
+
+# Angular
+node_modules/
+dist/
+.angular/
+coverage/
+
+# Outils
+.idea/
+.DS_Store
